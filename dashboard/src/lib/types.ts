@@ -27,6 +27,8 @@ export interface Transaction {
   balance: string;
   itemKey: string;
   category?: string;
+  sourceType?: 'bank' | 'credit_card';
+  bankName?: string;
 }
 
 export interface MonthlyData {
